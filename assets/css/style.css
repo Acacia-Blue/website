@@ -353,7 +353,8 @@ img { max-width: 100%; display: block; }
 .case-body { font-size: 14px; line-height: 1.65; color: var(--ink-soft); margin: 0 0 14px; }
 .case-link { font-size: 13px; font-weight: 700; color: var(--navy); text-decoration: none; }
 .case-link:hover { text-decoration: underline; }
-@media (max-width: 900px) { .case-grid { grid-template-columns: 1fr; } }
+.case-grid.case-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin: 0 auto; }
+@media (max-width: 900px) { .case-grid, .case-grid.case-grid-2 { grid-template-columns: 1fr; } .case-grid.case-grid-2 { max-width: 420px; } }
 
 
 /* ---------- founder profile ---------- */
